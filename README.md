@@ -254,8 +254,20 @@ favicon.ico             图标（版权见 LICENSE，不在 MIT 范围内）
 docs/                   界面截图
 tests/test_crypto.py    核心功能 + 安全闸门自测
 legacy/                 独立的老文件救援脚本（不依赖本 exe）
+.github/workflows/      ci.yml（push 跑测试）+ release.yml（tag 自动发版）
 CHANGELOG.md            版本改动记录
 ```
+
+## 发版流程（CI/CD）
+
+推一个 `v*` 标签，GitHub Actions 会全自动完成：**跑测试 → 打包 → 算 SHA256 → 建/更新 Release → 上传产物**。测试不过就不会发版。
+
+```powershell
+git tag -a v6.0.1 -m "v6.0.1"
+git push origin v6.0.1
+```
+
+工作流定义见 [.github/workflows/release.yml](.github/workflows/release.yml)。产物由 CI 的 Python 3.12 环境构建，和本机用 Python 3.14 构建的体积会有差异（依赖集合不同），功能一致。
 
 ## 第三方组件
 

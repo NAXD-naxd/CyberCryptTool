@@ -22,8 +22,12 @@ a = Analysis(
         'cryptography', 'pyzipper',
         'py7zr', 'py7zr.compressor', 'py7zr.io', 'py7zr.properties',
         'Cryptodome', 'Cryptodome.Cipher.AES', 'Cryptodome.Random',
-        'pybcj', 'pyppmd', 'inflate64', 'brotli', 'multivolumefile',
-        'texttable', 'psutil',
+        # 注意：py7zr 依赖的这些包，**导入名和 pip 包名不一样**
+        #   pip 名 pybcj       → import bcj
+        #   pip 名 pyppmd      → import pyppmd
+        #   pip 名 inflate64   → import inflate64
+        # 写成 'pybcj' 是无效的（PyInstaller 只会静静跳过，然后运行时报 ModuleNotFoundError）
+        'bcj', 'pyppmd', 'inflate64', 'multivolumefile', 'texttable', 'psutil',
     ],
     hookspath=[],
     hooksconfig={},

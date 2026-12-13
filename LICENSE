@@ -1,0 +1,56 @@
+MIT License
+
+Copyright (c) 2026 NAXD-naxd
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+
+## 第三方素材 / Third-party assets
+
+上面这份 MIT 授权**只覆盖代码和文档**，不覆盖下面这个文件：
+
+| 文件 | 说明 | 权利归属 |
+|---|---|---|
+| `favicon.ico` | 程序图标，取自网络上的二次元头像（《蔚蓝档案》角色 砂狼白子 / Shiroko） | 版权归 NEXON / Yostar 及原画作者，**未随本项目授权** |
+
+也就是说：
+
+- 代码你可以随便用（MIT），但**图标不能**跟着 MIT 一起分发。
+- 要再分发、商用或发布自己的版本，请把 `favicon.ico` 换成你有权使用的图。
+- 本项目对该图标的使用属于个人、非商业性质；如权利人提出异议，会立即移除。
+
+> The MIT license above covers **code and documentation only**. The file
+> `favicon.ico` is an image found on the internet (featuring the Blue Archive
+> character Shiroko) and remains the property of its respective rights holders.
+> It is **not** licensed under MIT. Replace it before redistributing or using
+> this project commercially.
+
+--------------------------------------------------------------------------------
+
+## 数据安全提示 / Data-safety notice
+
+本软件会对用户文件执行**不可撤销的删除**（仅在用户显式勾选「操作成功后删除源文件」
+且自检通过时）。作者不对因误操作、密码遗忘、磁盘故障或任何其他原因造成的
+数据丢失承担责任。请务必先用不重要的文件测试。
+
+> This software can permanently delete user files (only when the user explicitly
+> enables "delete source after success" and the self-check passes). The author
+> accepts no liability for data loss caused by misuse, forgotten passwords,
+> disk failure or any other reason. Test with disposable files first.

@@ -1,0 +1,28 @@
+# 构建产物
+build/
+dist/
+*.spec.bak
+*.exe
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# 运行 / 测试产生的文件
+*.myenc
+*.xor
+*.part
+_test_*/
+demo_*
+*.tmp
+output/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
